@@ -1,8 +1,8 @@
 1. Goto menu Setup>Business Processes configuration<br/>
 You will see the list of usual fields that have been migrated to this flexible field definition (here, sorted by field group, row and horizontal alignment) : 
-![Screenshot1](https://github.com/ericferon/glpi-archibp/blob/709b0f58c0ec180f10f1101510860834359740e5/ArchibpConfig-Screenshot1.png)
+![Screenshot1](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-Screenshot1.png)
 2. Click on "Add" or select one existing field to modify it : 
-![Screenshot2](https://github.com/ericferon/glpi-archibp/blob/709b0f58c0ec180f10f1101510860834359740e5/ArchibpConfig-Screenshot2.png)<br/>
+![Screenshot2](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-Screenshot2.png)<br/>
 The fields with a red border are controlled.
 3. Fill in a field "**name**"<br/>
 The field "name" is mandatory, must be lowercase, start with a letter, followed by letters, digits or underscores.<br/>
@@ -17,10 +17,10 @@ This will appear as field label, on the "Business Process" detail form.
 "Row" and "Hor.alignment" are mandatory.<br/>
 5.1 "**Field group**" may be empty : in this case, the field (name) will always be displayed, otherwise it will be displayed in an "accordion" that can be expanded or not.<br/>
 The combination "Field group"+"Row"+"Hor.alignment" must be unique.<br/>
-2 groups are predefined : "main" and "other". <br/>
-![Screenshot3](https://github.com/ericferon/glpi-archibp/blob/709b0f58c0ec180f10f1101510860834359740e5/ArchibpConfig-Screenshot3.png)<br/>
+4 groups are predefined : "A_main", "B_detail", "C_operation" and "D_contact". <br/>
+![Screenshot3](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-Screenshot3.png)<br/>
 You can add a new group (directly, by clicking the "+" sign, beside the field), modify one or suppress one, via the menu Dropdowns>Apps structures>Field groups.<br/>
-![Screenshot6](https://github.com/ericferon/glpi-archibp/blob/709b0f58c0ec180f10f1101510860834359740e5/ArchibpConfig-screenshot6.png)<br/>
+![Screenshot6](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-Screenshot6.png)<br/>
 5.1.1 Fill in the "_Name_" (it is mandatory).<br/>
 5.1.2 Fill in the "_Comments_" (it is mandatory).<br/>
 This will be displayed as the accordion's description.<br/>
@@ -32,11 +32,11 @@ If you suppress a field group, you are advised to suppress first the fields of t
 5.2 "**Row**" identifies the row in the (maybe empty) group.<br/>
 5.3 "**Hor.alignment**" specifies the column location and space used among the 3 columns in the row (left, center or right).<br>
 A field can use 
-* 1 (left, center or right), 
+* 1 (left, center, right or straddling 2 columns), 
 * 2 (left+center, center+right), or 
 * 3 (full row)<br/>
 columns :<br/>
-![Screenshot4](https://github.com/ericferon/glpi-archibp/blob/709b0f58c0ec180f10f1101510860834359740e5/ArchibpConfig-screenshot4.png)<br/>
+![Screenshot4](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-screenshot4.png)<br/>
 6. Fill in the "**DB Field Type**".<br/>
 It is mandatory.<br/>
 * if it is a "dropdown" list, you must choose "INT UNSIGNED".
@@ -64,7 +64,7 @@ For a dropdown or treedropdown list, this must be "Yes".<br/>
 12.2 you can add other asset lists or <br/>
 12.3 you create your own dropdown list.<br/>
 In the last 2 cases, you click on the "+" sign, beside the field.<br/>
-![Screenshot5](https://github.com/ericferon/glpi-archibp/blob/709b0f58c0ec180f10f1101510860834359740e5/ArchibpConfig-Screenshot5.png)<br/>
+![Screenshot5](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-screenshot5.png)<br/>
 12.3.1 You fill in the "_Name_" field with : <br/>
 * either an existing class name
 * either your own class name, in CamelCase, that must start with "PluginArchisw".<br/>
