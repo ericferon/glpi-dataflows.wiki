@@ -72,6 +72,8 @@ In the last 2 cases, you click on the "+" sign, beside the field.<br/>
 12.3.2 You change "_Has own dropdown_" to "Yes", in the rare cases where the "other asset list" has its own (non-standard) dropdown display function.<br/>
 12.3.3 You change "_Is limited by entity_" to "Yes", if the values are entity-dependent.<br/>
 12.3.4 You change "_Is hierarchical dropdown_" to "Yes", if the values are organized in a parent-child relation.<br/>
+12.3.5 You fill in the field "_As view on table_" with the name of a table ("glpi_...") if this table is already used in another class<br/>
+12.3.6 You can specify a WHERE clause for the view (without the reserved word WHERE), in the field "_View limited by WHERE clause_".
 
 13. **Join parameters** <br/>
 See GLPI's [Search Engine - Join parameters](https://glpi-developer-documentation.readthedocs.io/en/master/devapi/search.html#join-parameters) documentation for more details.<br/>
