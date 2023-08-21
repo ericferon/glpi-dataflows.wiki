@@ -9,6 +9,7 @@ The field "name" is mandatory, must be lowercase, start with a letter, followed 
 Some words are reserved and may not be used : id, name, completename, is_deleted, entities_id, is_recursive, sons_cache, ancestors_cache, date_mod.<br/>
 Depending on the "Search Data Type", the name must match some rules : 
 * if it is a "dropdown" list, it must end with "s_id"
+  moreover, if it's your own dropdown list, it must also start with "plugin_dataflows_", being followed by a plural name (without other underscore) ending thus with "s_id". The plural name corresponds to the singular name used in §12.3.1, 2nd bullet.
 * otherwise, it may not end with "s_id"
 4. Fill in a field "**description**"<br/>
 The field is mandatory.<br/>
@@ -54,8 +55,8 @@ You must choose among :
 * textarea : the field is displayed on several lines and the "DB Field Type" must be chosen among "TEXT" or "MEDIUMTEXT".<br/>
 See GLPI's [Search Engine - data types](https://glpi-developer-documentation.readthedocs.io/en/master/devapi/search.html#data-types) documentation for more details.<br/>
 8. Change the field "**Is read-only ?**" from its default value "No" to "Yes", if needed.<br/>
-9. Change the field "**Search allowed**" from its default value "Yes" to "No", if needed.<br/>
-If the value is "No", the field cannot be used in the search criteria and it can only be selected for display in the list form.<br/>
+9. Change the field "**Search disabled**" from its default value "Yes" to "No", if needed.<br/>
+If the value is "Yes", the field cannot be used in the search criteria and it can only be selected for display in the list form.<br/>
 10. Change the field "**Massive action allowed**" from its default value "No" to "Yes", if needed.<br/>
 11. Choose the "**Is linked to another class ?**" field value.<br/>
 For a dropdown or treedropdown list, this must be "Yes".<br/>
@@ -67,7 +68,7 @@ In the last 2 cases, you click on the "+" sign, beside the field.<br/>
 ![Screenshot5](https://github.com/ericferon/glpi-dataflows/blob/3eb503dd52644d13c38ac1a964082ab26e38c2db/DataflowsConfig-screenshot5.png)<br/>
 12.3.1 You fill in the "_Name_" field with : <br/>
 * either an existing class name
-* either your own class name, in CamelCase, that must start with "PluginArchisw".<br/>
+* either your own class name, in CamelCase, that must start with "PluginDataflows" and be followed by a singular word, whose plural form is used in §3, 1st bullet.<br/>
 12.3.2 You change "_Has own dropdown_" to "Yes", in the rare cases where the "other asset list" has its own (non-standard) dropdown display function.<br/>
 12.3.3 You change "_Is limited by entity_" to "Yes", if the values are entity-dependent.<br/>
 12.3.4 You change "_Is hierarchical dropdown_" to "Yes", if the values are organized in a parent-child relation.<br/>
